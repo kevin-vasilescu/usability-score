@@ -1,0 +1,3 @@
+participant,mental,physical,temporal,performance,effort,frustration,w_mental,w_physical,w_temporal,w_performance,w_effort,w_frustration
+p1,70,20,60,40,80,50,5,0,3,2,4,1
+p2,30,10,40,60,20,10,1,0,2,5,3,4

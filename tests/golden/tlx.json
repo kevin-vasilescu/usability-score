@@ -1,0 +1,58 @@
+{
+  "assumptions": "Assumptions: confidence intervals use the Student t distribution and assume roughly normal scores; they are very wide for small samples. Questionnaire answers are ordinal, so means are a convention. Intervals are clipped to the 0 to 100 scale for display. Higher means more workload on every scale; for performance, 0 is perfect.",
+  "confidence": 0.95,
+  "group_lines": [],
+  "headline": "2 participants. Mean raw TLX 40.8 (95% CI 0.0 to 100.0), mean weighted TLX 49.7, median 40.8.",
+  "kind": "tlx",
+  "participants": [
+    {
+      "group": "",
+      "participant": "p1",
+      "raw": 53.3333,
+      "weighted": 65.3333
+    },
+    {
+      "group": "",
+      "participant": "p2",
+      "raw": 28.3333,
+      "weighted": 34.0
+    }
+  ],
+  "summaries": {
+    "all": {
+      "ci_lower": 0.0,
+      "ci_lower_unclipped": -117.9942,
+      "ci_upper": 100.0,
+      "ci_upper_unclipped": 199.6609,
+      "max": 53.3333,
+      "mean": 40.8333,
+      "median": 40.8333,
+      "min": 28.3333,
+      "n": 2,
+      "sd": 17.6777,
+      "subscales": {
+        "effort": 50.0,
+        "frustration": 30.0,
+        "mental": 50.0,
+        "performance": 50.0,
+        "physical": 15.0,
+        "temporal": 50.0
+      },
+      "weighted": {
+        "ci_lower": 0.0,
+        "ci_lower_unclipped": -149.3972,
+        "ci_upper": 100.0,
+        "ci_upper_unclipped": 248.7305,
+        "max": 65.3333,
+        "mean": 49.6667,
+        "median": 49.6667,
+        "min": 34.0,
+        "n": 2,
+        "sd": 22.156
+      }
+    }
+  },
+  "warnings": [
+    "n = 2 is below 8: intervals are very wide"
+  ]
+}

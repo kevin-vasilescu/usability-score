@@ -1,0 +1,58 @@
+{
+  "assumptions": "Assumptions: confidence intervals use the Student t distribution and assume roughly normal scores; they are very wide for small samples. Questionnaire answers are ordinal, so means are a convention. Intervals are clipped to the 0 to 100 scale for display. The 68 benchmark is a rough convention, not a pass mark.",
+  "benchmark": 68,
+  "confidence": 0.95,
+  "group_lines": [],
+  "headline": "4 participants. Mean SUS 77.5 (95% CI 44.1 to 100.0), median 80.0. 75% scored above the 68 benchmark.",
+  "kind": "sus",
+  "participants": [
+    {
+      "group": "",
+      "learnability": 75.0,
+      "participant": "p1",
+      "sus": 75.0,
+      "usability": 75.0
+    },
+    {
+      "group": "",
+      "learnability": 100.0,
+      "participant": "p2",
+      "sus": 85.0,
+      "usability": 81.25
+    },
+    {
+      "group": "",
+      "learnability": 50.0,
+      "participant": "p3",
+      "sus": 50.0,
+      "usability": 50.0
+    },
+    {
+      "group": "",
+      "learnability": 100.0,
+      "participant": "p4",
+      "sus": 100.0,
+      "usability": 100.0
+    }
+  ],
+  "summaries": {
+    "all": {
+      "ci_lower": 44.0591,
+      "ci_lower_unclipped": 44.0591,
+      "ci_upper": 100.0,
+      "ci_upper_unclipped": 110.9409,
+      "max": 100.0,
+      "mean": 77.5,
+      "mean_learnability": 81.25,
+      "mean_usability": 76.5625,
+      "median": 80.0,
+      "min": 50.0,
+      "n": 4,
+      "sd": 21.0159,
+      "share_above_benchmark": 0.75
+    }
+  },
+  "warnings": [
+    "n = 4 is below 8: intervals are very wide"
+  ]
+}
